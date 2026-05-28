@@ -1,0 +1,1 @@
+"""Tests package for Receipt Inbox Processor."""

@@ -1,0 +1,19 @@
+{
+  "download_folder": "%USERPROFILE%\\Receipts",
+  "polling_interval_minutes": 5,
+  "log_path": "%~dp0logs\\app.log",
+  "state_file": "%~dp0data\\processed_state.json",
+  "mock_input": {
+    "enabled": true,
+    "subject": "Rimon Market",
+    "test_pdfs_folder": "C:\\Users\\kfirm\\Desktop\\tests"
+  },
+  "input_source": {
+    "type": "mock"
+  },
+  "email": {
+    "enabled": true,
+    "folder": "Email",
+    "polling_interval_minutes": 5
+  }
+}

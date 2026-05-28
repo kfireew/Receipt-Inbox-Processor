@@ -1,0 +1,13 @@
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# OS files
+Thumbs.db
+.DS_Store
